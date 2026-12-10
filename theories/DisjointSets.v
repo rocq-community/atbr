@@ -228,8 +228,8 @@ Module PosDisjointSets <: DISJOINTSETS Positive.
   Open Scope nat_scope. Notation S := Datatypes.S.
   Definition num := num.
   Definition eq_num := @eq num.
-  Notation "M '[' key ']' " := (NumMap.find key M)(at level 0, no associativity).
-  Notation "M '[' key '>-' v ']' " := (NumMap.add key v M)(at level 0, no associativity).
+  Notation "M '[' key ']' " := (NumMap.find key M) (at level 1, left associativity).
+  Notation "M '[' key '>-' v ']' " := (NumMap.add key v M) (at level 1, left associativity).
   Notation "'[]'" :=(NumMap.empty _).
   
   Structure UF :=
